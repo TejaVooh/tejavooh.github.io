@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-<title>Technology &amp; Product Leadership | Tejaanshu Khardekar</title>
-<meta name="description" content="CTO, fractional CTO and Head of Product. Technology strategy, build vs buy, MVP to scale, platform engineering, generative AI, transformation and technical due diligence.">
+<title>AI Reliability Engineering | Tejaanshu Khardekar</title>
+<meta name="description" content="Independent evaluation and validation for AI agents and RAG systems. Production readiness audits, evaluation harnesses, reliability retainers and independent model validation.">
 <meta name="author" content="Tejaanshu Khardekar">
-<meta name="keywords" content="CTO, fractional CTO, CTO as a service, interim CTO, virtual CTO, head of product, technology leadership, product leadership, technology strategy, build vs buy, tech stack selection, MVP development, 0 to 1, platform engineering, enterprise architecture, digital transformation, generative AI, AI consulting, RAG, AI governance, technical due diligence, investor readiness, cloud cost optimisation, technology advisory, GCC">
+<meta name="keywords" content="AI reliability, AI evaluation, LLM evaluation, RAG evaluation, agent evaluation, evaluation harness, golden datasets, LLM-as-judge, AI model validation, model risk management, RBI FREE-AI, AI production readiness">
 
 <link rel="canonical" href="https://www.tejanshu.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.tejanshu.com/">
-<meta property="og:title" content="Technology &amp; Product Leadership | Tejaanshu Khardekar">
-<meta property="og:description" content="CTO and fractional CTO. 0 to 1 platforms, digital products and generative AI. Strategy through production.">
+<meta property="og:title" content="AI Reliability Engineering | Tejaanshu Khardekar">
+<meta property="og:description" content="Evaluation and validation that takes AI agents and RAG systems from pilot to production.">
 <meta property="og:site_name" content="Tejaanshu Khardekar">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Technology &amp; Product Leadership | Tejaanshu Khardekar">
-<meta name="twitter:description" content="CTO and fractional CTO. 0 to 1 platforms, digital products and generative AI. Strategy through production.">
+<meta name="twitter:title" content="AI Reliability Engineering | Tejaanshu Khardekar">
+<meta name="twitter:description" content="Evaluation and validation that takes AI agents and RAG systems from pilot to production.">
 
 <link rel="icon" href="images/favicon.ico">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,41 +29,27 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Tejaanshu Khardekar",
+  "@type": "ProfessionalService",
+  "name": "Tejaanshu Khardekar | AI Reliability Engineering",
   "url": "https://www.tejanshu.com/",
   "email": "khardekar@tejanshu.com",
-  "jobTitle": "Technology & Product Leader",
-  "sameAs": "https://www.linkedin.com/in/tkhard/",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Bengaluru",
-    "addressCountry": "IN"
+  "founder": {
+    "@type": "Person",
+    "name": "Tejaanshu Khardekar",
+    "sameAs": "https://www.linkedin.com/in/tkhard/"
   },
-  "knowsAbout": [
-    "Technology strategy",
-    "Technology and product leadership",
-    "Fractional CTO services",
-    "Build vs buy decisions",
-    "Tech stack selection",
-    "MVP development",
-    "Enterprise architecture",
-    "Platform engineering",
-    "Product strategy and development",
-    "Digital transformation",
-    "Enterprise APIs and integrations",
-    "Enterprise search and knowledge platforms",
-    "Financial technology platforms",
-    "Generative AI",
-    "AI platforms and applications",
-    "Retrieval-augmented generation",
-    "Semantic retrieval",
-    "AI evaluation and governance",
-    "Technology security and compliance",
-    "Cloud cost optimisation",
-    "Technical due diligence",
-    "Technology operations and infrastructure"
-  ]
+  "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+  "areaServed": ["United States", "United Kingdom", "European Union", "India"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "AI Reliability Engineering",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Production Readiness Audit" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Evaluation Harness" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reliability Retainer" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Independent Model Validation" } }
+    ]
+  }
 }
 </script>
 
@@ -82,610 +68,170 @@
   --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color-scheme: light;
 }
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 72px;
-}
-
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--body);
-  font-size: 17px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  margin: 0;
+  background: var(--paper); color: var(--ink);
+  font-family: var(--body); font-size: 17px; line-height: 1.6;
+  -webkit-font-smoothing: antialiased; margin: 0;
 }
-
 .wrap {
-  max-width: 760px;
-  margin: 0 auto;
+  max-width: 760px; margin: 0 auto;
   padding-left: max(22px, env(safe-area-inset-left, 0px));
   padding-right: max(22px, env(safe-area-inset-right, 0px));
 }
 
 /* Navigation */
-
-header {
-  padding-block: 22px;
-}
-
-.nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.brand {
-  font-family: var(--display);
-  font-size: 19px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.nav-right {
-  display: flex;
-  gap: 19px;
-  align-items: baseline;
-  flex-wrap: wrap;
-}
-
-.nav a {
-  font-size: 14px;
-  color: var(--ink-soft);
-  text-decoration: none;
-}
-
-.nav a:hover {
-  color: var(--accent);
-}
-
-.nav a.cta {
-  color: var(--accent);
-  font-weight: 600;
-}
+header { padding-block: 22px; }
+.nav { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.brand { font-family: var(--display); font-size: 19px; font-weight: 500; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+.nav-right { display: flex; gap: 19px; align-items: baseline; flex-wrap: wrap; }
+.nav a { font-size: 14px; color: var(--ink-soft); text-decoration: none; }
+.nav a:hover { color: var(--accent); }
+.nav a.cta { color: var(--accent); font-weight: 600; }
 
 /* Hero */
-
-.hero {
-  padding-block: 48px 42px;
-}
-
-.eyebrow {
-  font-size: 14px;
-  color: var(--accent);
-  font-weight: 600;
-  margin: 0 0 18px;
-}
-
+.hero { padding-block: 48px 42px; }
+.eyebrow { font-size: 14px; color: var(--accent); font-weight: 600; margin: 0 0 18px; }
 h1 {
-  font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(30px, 5.8vw, 46px);
-  line-height: 1.12;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
-  margin: 0 0 20px;
+  font-family: var(--display); font-weight: 400;
+  font-size: clamp(30px, 5.8vw, 46px); line-height: 1.12;
+  letter-spacing: -0.02em; text-wrap: balance; margin: 0 0 20px;
 }
-
-h1 em {
-  font-style: italic;
-  color: var(--accent);
-}
-
-.lede {
-  font-size: 19px;
-  line-height: 1.55;
-  color: var(--ink-soft);
-  max-width: 58ch;
-  margin: 0 0 18px;
-}
-
-.location-line {
-  font-size: 14.5px;
-  color: var(--ink-faint);
-  margin: 0 0 26px;
-}
-
-.actions {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  align-items: center;
-}
-
+h1 em { font-style: italic; color: var(--accent); }
+.lede { font-size: 19px; line-height: 1.55; color: var(--ink-soft); max-width: 58ch; margin: 0 0 18px; }
+.location-line { font-size: 14.5px; color: var(--ink-faint); margin: 0 0 26px; }
+.actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
 .btn {
-  display: inline-block;
-  background: var(--accent);
-  color: #fff;
-  font-size: 15.5px;
-  font-weight: 600;
-  text-decoration: none;
-  padding: 12px 22px;
-  border-radius: 6px;
+  display: inline-block; background: var(--accent); color: #fff;
+  font-size: 15.5px; font-weight: 600; text-decoration: none;
+  padding: 12px 22px; border-radius: 6px;
 }
-
-.btn:hover {
-  background: var(--accent-ink);
-}
-
+.btn:hover { background: var(--accent-ink); }
 .btn-ghost {
-  display: inline-block;
-  background: transparent;
-  color: var(--accent);
-  font-size: 15.5px;
-  font-weight: 600;
-  text-decoration: none;
-  padding: 11px 21px;
-  border-radius: 6px;
-  border: 1px solid var(--accent);
+  display: inline-block; background: transparent; color: var(--accent);
+  font-size: 15.5px; font-weight: 600; text-decoration: none;
+  padding: 11px 21px; border-radius: 6px; border: 1px solid var(--accent);
 }
-
-.btn-ghost:hover {
-  background: var(--accent-wash);
-}
+.btn-ghost:hover { background: var(--accent-wash); }
 
 /* Sections */
-
-section {
-  padding-block: 42px;
-  border-top: 1px solid var(--line);
-}
-
+section { padding-block: 42px; border-top: 1px solid var(--line); }
 h2 {
-  font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(23px, 4vw, 29px);
-  line-height: 1.2;
-  letter-spacing: -0.015em;
-  text-wrap: balance;
-  margin: 0 0 24px;
+  font-family: var(--display); font-weight: 400;
+  font-size: clamp(23px, 4vw, 29px); line-height: 1.2;
+  letter-spacing: -0.015em; text-wrap: balance; margin: 0 0 24px;
 }
+.referral { font-size: 16px; color: var(--ink-soft); max-width: 58ch; margin: 0 0 26px; }
 
-.referral {
-  font-size: 16px;
-  color: var(--ink-soft);
-  max-width: 58ch;
-  margin: 0 0 26px;
+/* Stats */
+.stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--line); border: 1px solid var(--line);
+  border-radius: 10px; overflow: hidden;
 }
+.stat { background: var(--card); padding: 22px 18px; }
+.stat .big { font-family: var(--display); font-size: 30px; line-height: 1; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.stat .lab { font-size: 13.5px; color: var(--ink-faint); margin-top: 8px; line-height: 1.4; }
 
 /* Services */
-
 .svc {
-  display: grid;
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  overflow: hidden;
+  display: grid; gap: 1px; background: var(--line);
+  border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
 }
+.svc-item { background: var(--card); padding: 22px 24px; }
+.svc-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 0 0 8px; }
+.svc-item h3 { font-size: 17.5px; font-weight: 600; color: var(--ink); margin: 0; letter-spacing: -0.005em; }
+.svc-item .term { font-size: 13.5px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+.svc-item p { margin: 0 0 8px; font-size: 16px; line-height: 1.55; color: var(--ink-soft); }
+.svc-item p.out { margin: 0; font-size: 15px; color: var(--ink-faint); }
+.svc-item p.out b { color: var(--ink-soft); font-weight: 600; }
 
-.svc-item {
-  background: var(--card);
-  padding: 22px 24px;
-}
-
-.svc-item h3 {
-  font-size: 17.5px;
-  font-weight: 600;
-  color: var(--ink);
-  margin: 0 0 10px;
-  letter-spacing: -0.005em;
-}
-
-.svc-item p {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.55;
-  color: var(--ink-soft);
-}
-
-.svc-item ul {
-  margin: 0;
-  padding-left: 18px;
-  font-size: 15.5px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
-
-.svc-item ul ul {
-  margin: 2px 0 4px;
-  font-size: 15px;
-  color: var(--ink-faint);
-}
-
-.svc-item .more {
-  margin: 12px 0 0;
-  font-size: 15px;
-}
-
-.svc-item .more a,
-.audience-item a {
-  color: var(--accent);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.svc-item .more a:hover,
-.audience-item a:hover {
-  text-decoration: underline;
-}
-
-/* Audience sections */
-
-.audience {
-  display: grid;
-  gap: 18px;
-}
-
-.audience-item {
-  padding-bottom: 17px;
-  border-bottom: 1px solid var(--line);
-}
-
-.audience-item:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.audience-item h3 {
-  font-size: 17px;
-  font-weight: 600;
-  margin: 0 0 6px;
-}
-
-.audience-item p {
-  font-size: 16px;
-  color: var(--ink-soft);
-  margin: 0;
-  line-height: 1.55;
-}
-
-/* Engagement models */
-
-.eng {
-  display: grid;
-  gap: 16px;
-}
-
-.eng-item {
-  display: grid;
-  grid-template-columns: 210px 1fr;
-  gap: 18px;
-  align-items: baseline;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--line);
-}
-
-.eng-item:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.eng-item .n {
-  font-weight: 600;
-  font-size: 16px;
-  color: var(--ink);
-}
-
-.eng-item .d {
-  font-size: 16px;
-  color: var(--ink-soft);
-  line-height: 1.5;
-}
-
-/* Experience */
-
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  overflow: hidden;
-  margin-bottom: 24px;
-}
-
-.stat {
-  background: var(--card);
-  padding: 22px 18px;
-}
-
-.stat .big {
-  font-family: var(--display);
-  font-size: 30px;
-  line-height: 1;
-  letter-spacing: -0.01em;
-  font-variant-numeric: tabular-nums;
-}
-
-.stat .lab {
-  font-size: 13.5px;
-  color: var(--ink-faint);
-  margin-top: 8px;
-  line-height: 1.4;
-}
-
-.bio p {
-  max-width: 62ch;
-  color: var(--ink-soft);
-  margin: 0 0 14px;
-}
-
-.bio p b {
-  color: var(--ink);
-  font-weight: 600;
-}
-
-.proof {
-  margin: 20px 0 0;
-  padding: 15px 19px;
-  background: var(--accent-wash);
-  border-radius: 8px;
-  font-size: 15px;
-  color: var(--accent-ink);
-}
-
-/* Expertise */
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
+/* Tags */
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag {
-  font-size: 13.5px;
-  line-height: 1.3;
-  color: var(--ink-soft);
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 100px;
-  padding: 5px 12px;
-  white-space: nowrap;
+  font-size: 13.5px; line-height: 1.3; color: var(--ink-soft);
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 100px; padding: 5px 12px; white-space: nowrap;
 }
+
+/* Rows */
+.eng { display: grid; gap: 16px; }
+.eng-item {
+  display: grid; grid-template-columns: 170px 1fr; gap: 18px; align-items: baseline;
+  padding-bottom: 16px; border-bottom: 1px solid var(--line);
+}
+.eng-item:last-child { border-bottom: none; padding-bottom: 0; }
+.eng-item .n { font-weight: 600; font-size: 16px; color: var(--ink); }
+.eng-item .d { font-size: 16px; color: var(--ink-soft); line-height: 1.5; }
+
+.bio p { max-width: 62ch; color: var(--ink-soft); margin: 0 0 14px; }
+.bio p b { color: var(--ink); font-weight: 600; }
+.proof {
+  margin: 20px 0 0; padding: 15px 19px; background: var(--accent-wash);
+  border-radius: 8px; font-size: 15px; color: var(--accent-ink);
+}
+.stats + .bio { margin-top: 24px; }
 
 /* Contact */
-
-.contact-cta {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin: 0 0 26px;
-}
-
-.clines {
-  display: grid;
-}
-
+.contact-cta { display: flex; gap: 14px; flex-wrap: wrap; margin: 0 0 26px; }
+.clines { display: grid; }
 .cline {
-  display: grid;
-  grid-template-columns: 96px 1fr;
-  gap: 16px;
-  padding: 13px 0;
-  border-top: 1px solid var(--line);
-  align-items: baseline;
+  display: grid; grid-template-columns: 96px 1fr; gap: 16px;
+  padding: 13px 0; border-top: 1px solid var(--line); align-items: baseline;
 }
-
-.cline:last-child {
-  border-bottom: 1px solid var(--line);
-}
-
-.cline .k {
-  font-size: 13px;
-  color: var(--ink-faint);
-  font-weight: 600;
-}
-
-.cline .v {
-  font-size: 16px;
-  word-break: break-word;
-}
-
-.cline a {
-  color: var(--accent);
-  text-decoration: none;
-}
-
-.cline a:hover {
-  text-decoration: underline;
-}
-
-.copyrow {
-  display: inline-flex;
-  gap: 10px;
-  align-items: center;
-  flex-wrap: wrap;
-}
-
+.cline:last-child { border-bottom: 1px solid var(--line); }
+.cline .k { font-size: 13px; color: var(--ink-faint); font-weight: 600; }
+.cline .v { font-size: 16px; word-break: break-word; }
+.cline a { color: var(--accent); text-decoration: none; }
+.cline a:hover { text-decoration: underline; }
+.copyrow { display: inline-flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .copy {
-  font-family: var(--body);
-  font-size: 12.5px;
-  color: var(--ink-soft);
-  background: transparent;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  padding: 3px 9px;
-  cursor: pointer;
+  font-family: var(--body); font-size: 12.5px; color: var(--ink-soft);
+  background: transparent; border: 1px solid var(--line);
+  border-radius: 5px; padding: 3px 9px; cursor: pointer;
 }
-
-.copy:hover {
-  color: var(--accent);
-  border-color: var(--accent);
-}
+.copy:hover { color: var(--accent); border-color: var(--accent); }
 
 /* Footer */
+footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
+footer p { font-size: 13.5px; color: var(--ink-faint); margin: 0; }
+.flinks { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 12px; }
+.flinks a { font-size: 14px; color: var(--ink-soft); text-decoration: none; }
+.flinks a:hover { color: var(--accent); }
 
-footer {
-  padding-block: 24px 40px;
-  border-top: 1px solid var(--line);
-}
-
-footer p {
-  font-size: 13.5px;
-  color: var(--ink-faint);
-  margin: 0;
-}
-
-.flinks {
-  display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
-  margin-bottom: 12px;
-}
-
-.flinks a {
-  font-size: 14px;
-  color: var(--ink-soft);
-  text-decoration: none;
-}
-
-.flinks a:hover {
-  color: var(--accent);
-}
-
-/* Back to top */
-
-.to-top {
-  position: fixed;
-  right: max(20px, env(safe-area-inset-right, 0px));
-  bottom: max(20px, env(safe-area-inset-bottom, 0px));
-  width: 44px;
-  height: 44px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--accent);
-  color: #fff;
-  border: none;
-  border-radius: 50%;
-  box-shadow: 0 4px 14px rgba(15, 92, 84, 0.25);
-  cursor: pointer;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(8px);
-  transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
-  z-index: 50;
-}
-
-.to-top.show {
-  opacity: 1;
-  visibility: visible;
-  transform: none;
-}
-
-.to-top:hover {
-  background: var(--accent-ink);
-}
-
-/* Accessibility and responsive layout */
-
-a:focus-visible,
-button:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-  border-radius: 3px;
-}
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
 
 @media (min-width: 601px) {
   header {
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    padding-block: 14px;
+    position: sticky; top: 0; z-index: 40; padding-block: 14px;
     background: rgba(246, 244, 239, 0.92);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--line);
   }
 }
-
-@media (max-width: 700px) {
-  .nav {
-    align-items: flex-start;
-  }
-
-  .nav-right {
-    gap: 12px 16px;
-  }
-}
-
 @media (max-width: 600px) {
-  .eng-item {
-    grid-template-columns: 1fr;
-    gap: 5px;
-  }
-
-  .stats {
-    grid-template-columns: 1fr;
-  }
-
-  .tag {
-    font-size: 13px;
-    padding: 4px 10px;
-  }
+  .stats { grid-template-columns: 1fr; }
+  .eng-item { grid-template-columns: 1fr; gap: 5px; }
 }
-
 @media (max-width: 420px) {
-  .nav {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .nav-right {
-    gap: 10px 14px;
-  }
-
-  .nav a {
-    font-size: 13px;
-  }
-
-  .cline {
-    grid-template-columns: 76px 1fr;
-    gap: 10px;
-  }
+  .nav { flex-direction: column; gap: 12px; }
+  .nav a { font-size: 13px; }
+  .cline { grid-template-columns: 76px 1fr; gap: 10px; }
 }
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 
 <body>
-
-<button id="to-top" class="to-top" type="button" aria-label="Back to top">
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-       stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M12 19V5"></path>
-    <path d="M5 12l7-7 7 7"></path>
-  </svg>
-</button>
-
 <div class="wrap">
 
 <header>
   <nav class="nav" aria-label="Main navigation">
     <a class="brand" href="/">Tejaanshu Khardekar</a>
-
     <span class="nav-right">
       <a href="#services">Services</a>
-      <a href="/ai-services.html">AI Services</a>
-      <a href="#founders">Founders</a>
-      <a href="#investors">Investors</a>
-      <a href="#engagements">Engagements</a>
+      <a href="#approach">Approach</a>
       <a href="#experience">Experience</a>
       <a href="#contact" class="cta">Contact</a>
     </span>
@@ -695,334 +241,153 @@ button:focus-visible {
 <main>
 
   <!-- Hero -->
-
   <div class="hero" id="about">
-    <p class="eyebrow">CTO &middot; Fractional CTO &middot; Head of Product</p>
+    <p class="eyebrow">AI Reliability Engineering</p>
 
-    <h1>Technology &amp; Product <em>Leadership</em></h1>
+    <h1>AI systems from pilot to production, <em>with evidence</em></h1>
 
     <p class="lede">
-      0 to 1 platforms, digital products and generative AI.
-      Strategy through production.
+      Independent evaluation and validation for AI agents and RAG systems.
+      I built the evaluation layer for Deloitte AI Core.
     </p>
 
     <p class="location-line">
-      Bengaluru and Pune, India &middot; Clients in India, GCC, UK
+      Pune, India &middot; Clients in the US, UK, EU and India
     </p>
 
     <div class="actions">
       <a href="https://cal.com/tejaanshu/discovery" class="btn">Schedule a Call</a>
-      <a href="/ai-services.html" class="btn-ghost">AI Services</a>
+      <a href="#services" class="btn-ghost">Services</a>
     </div>
   </div>
 
 
   <!-- Services -->
-
   <section id="services">
     <h2>Services</h2>
 
-    <p class="referral">
-      Strategy, architecture, engineering, delivery and operations.
-    </p>
+    <p class="referral">Fixed scope, fixed price. Priced after a 30-minute call.</p>
 
     <div class="svc">
 
       <div class="svc-item">
-        <h3>Technology &amp; Product Leadership</h3>
-        <ul>
-          <li>Technology strategy and roadmaps</li>
-          <li>Product strategy</li>
-          <li>Build vs buy and tech stack decisions</li>
-          <li>Engineering organisation
-            <ul>
-              <li>Team structure and first engineering hires</li>
-              <li>Capability development</li>
-              <li>Delivery governance</li>
-            </ul>
-          </li>
-          <li>Architecture decisions</li>
-        </ul>
+        <div class="svc-head"><h3>Production Readiness Audit</h3><span class="term">2 weeks</span></div>
+        <p>One AI system, tested against production standards.</p>
+        <p class="out"><b>Deliverables.</b> Baseline scores, failure analysis, risk register, go or no-go.</p>
       </div>
 
       <div class="svc-item">
-        <h3>Product &amp; Platform Engineering</h3>
-        <ul>
-          <li>MVP to production, 0 to 1</li>
-          <li>Platform architecture
-            <ul>
-              <li>APIs and integrations</li>
-              <li>Cloud and infrastructure</li>
-              <li>Data and knowledge systems</li>
-            </ul>
-          </li>
-          <li>Performance, reliability, scalability</li>
-        </ul>
+        <div class="svc-head"><h3>Evaluation Harness</h3><span class="term">4 to 8 weeks</span></div>
+        <p>Evaluation built into your release pipeline.</p>
+        <p class="out"><b>Deliverables.</b> Golden datasets, automated evaluators, CI/CD regression gates, production monitoring.</p>
       </div>
 
       <div class="svc-item">
-        <h3>Transformation &amp; Assessment</h3>
-        <ul>
-          <li>Architecture assessment and code audit</li>
-          <li>Technical due diligence</li>
-          <li>Legacy modernisation, rebuild vs refactor</li>
-          <li>Engineering effectiveness
-            <ul>
-              <li>Reliability</li>
-              <li>Security and technical risk</li>
-              <li>Cloud cost optimisation (FinOps)</li>
-            </ul>
-          </li>
-        </ul>
+        <div class="svc-head"><h3>Reliability Retainer</h3><span class="term">Monthly</span></div>
+        <p>Continuous evaluation as models, prompts and data change.</p>
+        <p class="out"><b>Deliverables.</b> Release reports, new tests from production failures, model comparisons.</p>
       </div>
 
       <div class="svc-item">
-        <h3>AI Services</h3>
-        <ul>
-          <li>Generative AI strategy and AI consulting</li>
-          <li>RAG, AI agents and MCP integration</li>
-          <li>LLM platforms and LLMOps</li>
-          <li>AI evaluation, security and governance</li>
-        </ul>
-        <p class="more"><a href="/ai-services.html">All 71 AI services &rarr;</a></p>
+        <div class="svc-head"><h3>Independent Model Validation</h3><span class="term">3 to 6 weeks per model</span></div>
+        <p>For banks, NBFCs, insurers and fintechs. Mapped to RBI FREE-AI and model risk guidance.</p>
+        <p class="out"><b>Deliverables.</b> Model tiering, validation and adversarial testing, board-ready evidence pack.</p>
       </div>
 
     </div>
   </section>
 
 
-  <!-- Founders -->
+  <!-- Measures -->
+  <section id="measures">
+    <h2>What Is Measured</h2>
 
-  <section id="founders">
-    <h2>Founders</h2>
-
-    <p class="referral">
-      Fractional CTO and CTO as a Service for startups.
-      Technology direction, product delivery, engineering capability.
-    </p>
-
-    <div class="audience">
-
-      <div class="audience-item">
-        <h3>Fractional CTO</h3>
-        <p>Technical co-founder alternative. Strategy, architecture, first engineering hires.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>Build vs Buy</h3>
-        <p>Tech stack selection. Build, buy or SaaS decisions. Vendor and agency selection.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>MVP to Scale</h3>
-        <p>MVP scoping, 0 to 1 build, rebuild vs refactor, technical debt reduction.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>Investor Readiness</h3>
-        <p>Due diligence preparation. Architecture, security and engineering documentation.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>Security &amp; Cloud</h3>
-        <p>SOC 2 and ISO 27001 readiness. Cloud cost optimisation.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>AI Adoption</h3>
-        <p>Generative AI use cases, AI pilots, evaluation, governance. <a href="/ai-services.html">AI Services</a></p>
-      </div>
-
+    <div class="tags">
+      <span class="tag">Faithfulness</span>
+      <span class="tag">Answer relevancy</span>
+      <span class="tag">Context precision</span>
+      <span class="tag">Context recall</span>
+      <span class="tag">Grounding failure</span>
+      <span class="tag">Hallucination rate</span>
+      <span class="tag">Multi-turn consistency</span>
+      <span class="tag">Agent task success</span>
+      <span class="tag">Tool-call accuracy</span>
+      <span class="tag">Regression between releases</span>
+      <span class="tag">Drift</span>
+      <span class="tag">Cost and latency</span>
     </div>
   </section>
 
 
-  <!-- Investors -->
-
-  <section id="investors">
-    <h2>Investors</h2>
-
-    <p class="referral">
-      Independent technology assessment. Portfolio technology leadership.
-    </p>
-
-    <div class="audience">
-
-      <div class="audience-item">
-        <h3>Technical Due Diligence</h3>
-        <p>Architecture, codebase, engineering team, dependencies, security, scalability, resilience.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>AI Due Diligence</h3>
-        <p>AI claims verification, model dependency, data defensibility, inference cost.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>Investment Assessment</h3>
-        <p>Technology maturity, technical debt, infrastructure cost, platform economics, delivery effort.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>Portfolio Leadership</h3>
-        <p>Architecture standards, engineering priorities, shared platforms, cross-portfolio integration.</p>
-      </div>
-
-      <div class="audience-item">
-        <h3>Technology Roadmaps</h3>
-        <p>Milestones, resourcing and measurable outcomes aligned to the investment plan.</p>
-      </div>
-
-    </div>
-
-    <p class="proof">
-      Conflict policy: one side per transaction.
-    </p>
-  </section>
-
-
-  <!-- Engagements -->
-
-  <section id="engagements">
-    <h2>Engagements</h2>
-
-    <p class="referral">
-      Full-time, fractional or fixed scope.
-    </p>
+  <!-- Approach -->
+  <section id="approach">
+    <h2>Approach</h2>
 
     <div class="eng">
-
       <div class="eng-item">
-        <span class="n">Full-Time Executive</span>
-        <span class="d">CTO, CPO, VP Engineering. Ownership of technology, product and operations.</span>
+        <span class="n">Your environment</span>
+        <span class="d">Work runs in your cloud. Data stays with you.</span>
       </div>
-
       <div class="eng-item">
-        <span class="n">Fractional CTO</span>
-        <span class="d">CTO as a Service or interim CTO. Part-time or fixed term.</span>
+        <span class="n">Your code</span>
+        <span class="d">Deliverables are yours. No licence fees, no lock-in.</span>
       </div>
-
       <div class="eng-item">
-        <span class="n">Advisory</span>
-        <span class="d">Strategy, build vs buy, architecture decisions, operating model, roadmaps.</span>
+        <span class="n">Tool-agnostic</span>
+        <span class="d">Ragas, Weave, DeepEval, Langfuse, Braintrust, Arize Phoenix, OpenTelemetry.</span>
       </div>
-
       <div class="eng-item">
-        <span class="n">Independent Assessment</span>
-        <span class="d">Fixed scope. Architecture, code audit, security, scalability, risk, cost.</span>
+        <span class="n">Confidential</span>
+        <span class="d">NDA by default. Clients and findings are not published without consent.</span>
       </div>
-
     </div>
   </section>
 
 
   <!-- Experience -->
-
   <section id="experience">
     <h2>Experience</h2>
 
     <div class="stats">
-
       <div class="stat">
         <div class="big">23+</div>
         <div class="lab">Years in enterprise technology</div>
       </div>
-
       <div class="stat">
-        <div class="big">14+</div>
-        <div class="lab">Platforms built 0 to 1 and into production</div>
+        <div class="big">1M+</div>
+        <div class="lab">Daily interactions on the AI platform I evaluated</div>
       </div>
-
       <div class="stat">
         <div class="big">$1B+</div>
         <div class="lab">AUM on investment platforms delivered</div>
       </div>
-
     </div>
 
     <div class="bio">
-
       <p>
-        <b>Sectors.</b> Enterprise technology, financial services, investment
-        management, SaaS, developer platforms, AI.
+        <b>Deloitte AI Core.</b> AI Lead, Product and Evals, through KANINI.
+        Built the evaluation layer: faithfulness, answer relevancy, context
+        precision and recall, tracked across releases.
       </p>
-
+      <p>
+        <b>Studio DAF.</b> Head of AI Platforms. GenAI learning platform,
+        built 0 to 1.
+      </p>
       <p>
         <b>Organisations.</b> Adobe, Persistent Systems, Oracle, Fiserv,
         Linedata, PTC, Digital.ai, Deloitte.
       </p>
-
-      <p>
-        <b>Ventures.</b> Product and platform lead, Studio DAF.
-        Co-founder, ProgramBots (STEM learning).
-      </p>
-
-      <p>
-        <b>Scope.</b> Technology operations, product management, platform
-        architecture, API ecosystems, knowledge systems, generative AI products.
-      </p>
-
-      <p class="proof">
-        Confidentiality: client data, findings and architecture are not published without consent.
-      </p>
-
-    </div>
-  </section>
-
-
-  <!-- Expertise -->
-
-  <section id="domains">
-    <h2>Expertise</h2>
-
-    <div class="tags">
-
-      <span class="tag">Technology strategy</span>
-      <span class="tag">Product strategy</span>
-      <span class="tag">Fractional CTO</span>
-      <span class="tag">Build vs buy</span>
-      <span class="tag">Tech stack selection</span>
-      <span class="tag">MVP development</span>
-      <span class="tag">Enterprise architecture</span>
-      <span class="tag">Platform engineering</span>
-      <span class="tag">API architecture</span>
-      <span class="tag">REST and GraphQL</span>
-      <span class="tag">Enterprise search</span>
-      <span class="tag">Knowledge platforms</span>
-      <span class="tag">SaaS platforms</span>
-      <span class="tag">Financial technology</span>
-      <span class="tag">Investment management</span>
-      <span class="tag">Product development</span>
-      <span class="tag">Digital transformation</span>
-      <span class="tag">Technology operations</span>
-      <span class="tag">Infrastructure and scalability</span>
-      <span class="tag">DevOps and CI/CD</span>
-      <span class="tag">Cloud architecture</span>
-      <span class="tag">Cloud cost optimisation</span>
-      <span class="tag">System integration</span>
-      <span class="tag">Generative AI</span>
-      <span class="tag">AI platforms</span>
-      <span class="tag">Retrieval-augmented generation</span>
-      <span class="tag">Semantic retrieval</span>
-      <span class="tag">AI agents</span>
-      <span class="tag">AI evaluation</span>
-      <span class="tag">AI governance</span>
-      <span class="tag">AI security</span>
-      <span class="tag">Technical due diligence</span>
-      <span class="tag">Technology economics</span>
-
     </div>
   </section>
 
 
   <!-- Contact -->
-
   <section id="contact">
     <h2>Contact</h2>
 
     <p class="referral">
-      Leadership roles, fractional CTO, platform builds, transformation and advisory.
-      Include scope and target outcomes.
+      Bring one AI system you need in production. Include its stage,
+      what is blocking release, and any regulatory requirement.
     </p>
 
     <div class="contact-cta">
@@ -1030,114 +395,55 @@ button:focus-visible {
     </div>
 
     <div class="clines">
-
       <div class="cline">
         <span class="k">Email</span>
         <span class="v copyrow">
           <span>khardekar@tejanshu.com</span>
-          <button class="copy" type="button"
-                  data-copy="khardekar@tejanshu.com">
-            Copy
-          </button>
+          <button class="copy" type="button" data-copy="khardekar@tejanshu.com">Copy</button>
         </span>
       </div>
-
       <div class="cline">
         <span class="k">LinkedIn</span>
-        <span class="v">
-          <a href="https://www.linkedin.com/in/tkhard/">linkedin.com/in/tkhard</a>
-        </span>
+        <span class="v"><a href="https://www.linkedin.com/in/tkhard/">linkedin.com/in/tkhard</a></span>
       </div>
-
       <div class="cline">
         <span class="k">Location</span>
-        <span class="v">Bengaluru and Pune, India &middot; Remote and on-site, international.</span>
+        <span class="v">Pune, India &middot; Remote, worldwide</span>
       </div>
-
     </div>
   </section>
 
 </main>
 
 <footer>
-
   <div class="flinks">
     <a href="/">Home</a>
-    <a href="/ai-services.html">AI Services</a>
     <a href="/terms.html">Terms</a>
     <a href="/privacy-policy.html">Privacy</a>
     <a href="/refund-policy.html">Refund &amp; Cancellation</a>
     <a href="/service-delivery.html">Service Delivery</a>
     <a href="#contact">Contact</a>
   </div>
-
-  <p>
-    &copy; <span id="yr">2026</span> Tejaanshu Khardekar
-    &middot; Technology &amp; Product Leadership
-    &middot; Bengaluru and Pune, India
-  </p>
-
+  <p>&copy; <span id="yr">2026</span> Tejaanshu Khardekar &middot; AI Reliability Engineering &middot; Pune, India</p>
 </footer>
 
 </div>
 
 <script>
-  // Copyright year.
   var yrEl = document.getElementById("yr");
+  if (yrEl) { yrEl.textContent = new Date().getFullYear(); }
 
-  if (yrEl) {
-    yrEl.textContent = new Date().getFullYear();
-  }
-
-  // Back to top button.
-  (function () {
-    var btn = document.getElementById("to-top");
-    if (!btn) return;
-
-    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    window.addEventListener("scroll", function () {
-      btn.classList.toggle("show", window.scrollY > 600);
-    }, { passive: true });
-
-    btn.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
-    });
-  })();
-
-  // Copy email address.
   document.querySelectorAll(".copy").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var text = btn.getAttribute("data-copy");
-
       var flip = function () {
         var old = btn.textContent;
         btn.textContent = "Copied";
-
-        setTimeout(function () {
-          btn.textContent = old;
-        }, 1400);
+        setTimeout(function () { btn.textContent = old; }, 1400);
       };
-
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text)
-          .then(flip)
-          .catch(function () {
-            try {
-              var span = btn.previousElementSibling;
-              var range = document.createRange();
-              range.selectNodeContents(span);
-
-              var selection = window.getSelection();
-              selection.removeAllRanges();
-              selection.addRange(range);
-            } catch (e) {}
-
-            flip();
-          });
-      } else {
-        flip();
-      }
+        navigator.clipboard.writeText(text).then(flip).catch(flip);
+      } else { flip(); }
     });
   });
 </script>
